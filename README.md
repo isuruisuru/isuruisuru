@@ -25,23 +25,12 @@
 
 ### About Me
 
-I'm **Chamod Isuru**, a Full Stack Developer at **Ones & Zeros**, based in **Kegalle, Sri Lanka**. I build end-to-end web applications, backend APIs, cross-platform mobile apps, and AI-assisted systems with a focus on clean architecture and practical developer experience.
+I'm **Chamod Isuru**, a Full Stack Developer based in **Sri Lanka**. I build end-to-end web applications, backend APIs, cross-platform mobile apps, and AI-assisted systems with a focus on clean architecture and practical developer experience.
 
 - **Building:** Full-stack web platforms with **Next.js, TypeScript, Spring Boot, Node.js & FastAPI**
 - **Exploring:** AI-integrated workflows, containerized services with **Docker**, and cross-platform UI with **Flutter**
 - **Ask me about:** React, Next.js, Tailwind CSS, Spring Boot, Express, PostgreSQL, and MongoDB
 - **Off the keyboard:** Always listening to music — a lot of it.
-
----
-
-### Featured Projects
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [**smart-task-prioritization-system**](https://github.com/isuruisuru/smart-task-prioritization-system) | Full-stack task management platform with AI-powered prioritization, auth, analytics, and email notifications. | `Next.js` `TypeScript` `Express` `MongoDB` `FastAPI` `Docker` |
-| [**content-calendar**](https://github.com/isuruisuru/content-calendar) | RESTful backend service for managing and scheduling editorial content workflows. | `Java` `Spring Boot` |
-| [**payroll**](https://github.com/isuruisuru/payroll) | Employee payroll management backend service built with clean REST principles. | `Java` `Spring Boot` |
-| [**loan-eligibility-prediction-neural**](https://github.com/isuruisuru/loan-eligibility-prediction-neural) | Binary classification neural network model predicting personal bank loan eligibility. | `Python` `Jupyter` `ML` |
 
 ---
 
