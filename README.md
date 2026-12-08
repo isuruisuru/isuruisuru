@@ -1,138 +1,81 @@
-![MasterHead](https://miro.medium.com/max/1400/1*OxT7UjIwhklKE8d8SFyo7g.gif)
-<h1 align="center">Hi 👋🏾,  I'm Chamod Isuru</h1>
-<h3 align="center">A passionate full stack developer from Sri Lanka</h3>
-<img align="right" alt="coder-guy" width="320" style="border-radius:15px 50px;" src="https://camo.githubusercontent.com/cae12fddd9d6982901d82580bdf321d81fb299141098ca1c2d4891870827bf17/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313336302f302a37513379765349765f7430696f4a2d5a2e676966">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Chamod Isuru — Full Stack Developer" src="./assets/hero-dark.svg" width="100%" />
+  </picture>
+</p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=isuruisuru&label=Profile%20views&color=0e75b6&style=flat" alt="isuruisuru" /> </p>
-
-<!-- <p align="left"> <a href="https://twitter.com/kirihodi" target="blank"><img src="https://img.shields.io/twitter/follow/kirihodi?logo=twitter&style=for-the-badge" alt="kirihodi" /></a> </p> -->
-
-- 🌱 I’m currently learning **Spring Boot, Postgres, React, Flutter**
-
-- 💬 Ask me about **HTML, CSS, Bootstrap, TailwindCSS, JavaScript, React, Spring Boot, Postgres**
-
-- 📫 How to reach me **chamodisuru@gmail.com**
-
-- ⚡ Fun fact **I listen to a lot of music... a lott :)**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://codepen.io/isuruisuru" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="isuruisuru" height="30" width="40" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/isurusenaratne/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  
-<!-- <a href="https://twitter.com/kirihodi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="kirihodi" height="30" width="40" /></a> -->
-
-  <a href="https://linkedin.com/in/isurusenaratne" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="isurusenaratne" height="30" width="40" />
+  <a href="mailto:chamodisuru@gmail.com">
+    <img src="https://img.shields.io/badge/Email-chamodisuru%40gmail.com-1F2328?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  
-  <a href="https://discord.gg/795212360801320980" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="795212360801320980" height="30" width="40" />
+  <a href="https://codepen.io/isuruisuru">
+    <img src="https://img.shields.io/badge/CodePen-000000?style=flat-square&logo=codepen&logoColor=white" alt="CodePen" />
+  </a>
+  <a href="https://discord.gg/795212360801320980">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" />
   </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://spring.io/" target="_blank" rel="noreferrer"> 
-    <img src="https://spring.io/img/logos/spring-initializr.svg" alt="springboot" width="40" height="40"/> 
-  </a> 
-  
-  <a href="https://appwrite.io" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/appwriteio/appwriteio-icon.svg" alt="appwrite" width="40" height="40"/> 
-  </a> 
-  
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> 
-  </a> 
-  
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> 
-  </a> 
-  
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> 
-  </a> 
-  
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
-  </a> 
-  
-  <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> 
-  </a> 
-  
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> 
-  </a> 
-  
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> 
-  </a> 
-  
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
-  </a> 
+---
 
-   <a href="https://react.dev/" target="_blank" rel="noreferrer"> 
-    <img src="https://logos-download.com/wp-content/uploads/2016/09/React_logo_logotype_emblem.png" alt="react" width="40" height="40"/> 
-  </a> 
-  
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> 
-  </a> 
-  
-  <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> 
-  </a> 
-  
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> 
-  </a> 
-  
-  <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> 
-  </a> 
+### About Me
 
-  <a href="https://www.canva.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://static.canva.com/web/images/12487a1e0770d29351bd4ce4f87ec8fe.svg" alt="canva" width="40" height="40"/> 
-  </a> 
-  
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>  
-  </a> 
+I'm **Chamod Isuru**, a Full Stack Developer at **Ones & Zeros**, based in **Kegalle, Sri Lanka**. I build end-to-end web applications, backend APIs, cross-platform mobile apps, and AI-assisted systems with a focus on clean architecture and practical developer experience.
 
-  <a href="https://flutter.dev/" target="_blank" rel="noreferrer"> 
-    <img src="https://storage.googleapis.com/cms-storage-bucket/ec64036b4eacc9f3fd73.svg" alt="flutter" width="40" height="40"/>  
-  </a> 
-  
+- **Building:** Full-stack web platforms with **Next.js, TypeScript, Spring Boot, Node.js & FastAPI**
+- **Exploring:** AI-integrated workflows, containerized services with **Docker**, and cross-platform UI with **Flutter**
+- **Ask me about:** React, Next.js, Tailwind CSS, Spring Boot, Express, PostgreSQL, and MongoDB
+- **Off the keyboard:** Always listening to music — a lot of it.
+
+---
+
+### Featured Projects
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [**smart-task-prioritization-system**](https://github.com/isuruisuru/smart-task-prioritization-system) | Full-stack task management platform with AI-powered prioritization, auth, analytics, and email notifications. | `Next.js` `TypeScript` `Express` `MongoDB` `FastAPI` `Docker` |
+| [**content-calendar**](https://github.com/isuruisuru/content-calendar) | RESTful backend service for managing and scheduling editorial content workflows. | `Java` `Spring Boot` |
+| [**payroll**](https://github.com/isuruisuru/payroll) | Employee payroll management backend service built with clean REST principles. | `Java` `Spring Boot` |
+| [**loan-eligibility-prediction-neural**](https://github.com/isuruisuru/loan-eligibility-prediction-neural) | Binary classification neural network model predicting personal bank loan eligibility. | `Python` `Jupyter` `ML` |
+
+---
+
+### Tech Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cjava%2Cpy%2Cc%2Ccpp&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cjava%2Cpy%2Cc%2Ccpp&theme=light" /><img src="https://skillicons.dev/icons?i=ts,js,java,py,c,cpp&theme=dark" alt="TypeScript, JavaScript, Java, Python, C, C++" height="36" /></picture> |
+| **Frontend & Mobile** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cflutter%2Chtml%2Ccss%2Cbootstrap&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cflutter%2Chtml%2Ccss%2Cbootstrap&theme=light" /><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter,html,css,bootstrap&theme=dark" alt="React, Next.js, Tailwind CSS, Flutter, HTML, CSS, Bootstrap" height="36" /></picture> |
+| **Backend & Databases** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring%2Cnodejs%2Cexpress%2Cfastapi%2Cdjango%2Cpostgres%2Cmongodb%2Cmysql%2Cappwrite&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=spring%2Cnodejs%2Cexpress%2Cfastapi%2Cdjango%2Cpostgres%2Cmongodb%2Cmysql%2Cappwrite&theme=light" /><img src="https://skillicons.dev/icons?i=spring,nodejs,express,fastapi,django,postgres,mongodb,mysql,appwrite&theme=dark" alt="Spring Boot, Node.js, Express, FastAPI, Django, PostgreSQL, MongoDB, MySQL, Appwrite" height="36" /></picture> |
+| **DevOps & Tooling** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Cgit%2Cgithub%2Clinux%2Cpostman%2Cvscode&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker%2Cgit%2Cgithub%2Clinux%2Cpostman%2Cvscode&theme=light" /><img src="https://skillicons.dev/icons?i=docker,git,github,linux,postman,vscode&theme=dark" alt="Docker, Git, GitHub, Linux, Postman, VS Code" height="36" /></picture> |
+
+---
+
+### GitHub Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=isuruisuru&show_icons=true&show=contributions&border_radius=8&theme=dark_github" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=isuruisuru&show_icons=true&show=contributions&border_radius=8&theme=light_github" />
+    <img src="https://github-stats-extended.vercel.app/api?username=isuruisuru&show_icons=true&show=contributions&border_radius=8&theme=dark_github" alt="Chamod Isuru's GitHub Stats" height="170" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=isuruisuru&layout=compact&border_radius=8&theme=dark_github" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=isuruisuru&layout=compact&border_radius=8&theme=light_github" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=isuruisuru&layout=compact&border_radius=8&theme=dark_github" alt="Chamod Isuru's Top Languages" height="170" />
+  </picture>
 </p>
 
-<div style="
-  display: flex; 
-  flex-direction: column;
-  ">
-  
-  <div style="
-    display: flex;
-    flex-direction: row;
-    width: fit-content;
-    ">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=isuruisuru&" alt="isuruisuru"/>
-    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMWp0ZHQ3eW8zOXE5NXoyanBnenV0bzY1c3U0cm5nemo4bXUydWh5byZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l0amJzVHIAfl7jMDos/giphy.gif" height="195px"/>
-  </div>
-
-  <div style="
-    padding: 5px;
-    display: flex;
-    flex-direction: row;
-    ">
-    <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ryo-ma&row=2&column=4" alt="isuruisuru" width="495px" /> </a>
-    <img
-src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMWp0ZHQ3eW8zOXE5NXoyanBnenV0bzY1c3U0cm5nemo4bXUydWh5byZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l0amJzVHIAfl7jMDos/giphy.gif" height="245px" width="234px"/>
-  </div>
-</div>
-
-<div>
-  <img src="https://media.tenor.com/KCsT6P2QQJUAAAAC/steve-carell-pew.gif" height="300px" width="495px"/>
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=isuruisuru&border_radius=8&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=isuruisuru&border_radius=8&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=0969DA&fire=0969DA&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0969DA&sideLabels=656D76&dates=656D76" />
+    <img src="https://streak-stats.demolab.com/?user=isuruisuru&border_radius=8&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" alt="Chamod Isuru's GitHub Streak" height="170" />
+  </picture>
+</p>

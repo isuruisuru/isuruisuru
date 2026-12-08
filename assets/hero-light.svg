@@ -1,0 +1,82 @@
+<svg width="850" height="220" viewBox="0 0 850 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chamod Isuru — Full Stack Developer">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="850" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="60%" stop-color="#F6F8FA" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+    <radialGradient id="glow-blue-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 40) rotate(135) scale(340 240)">
+      <stop offset="0%" stop-color="#0969DA" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#0969DA" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-emerald-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(110 200) rotate(-25) scale(260 160)">
+      <stop offset="0%" stop-color="#1A7F37" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#1A7F37" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="dots-light" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#656D76" fill-opacity="0.20" />
+    </pattern>
+    <clipPath id="card-clip-light">
+      <rect x="0.5" y="0.5" width="849" height="219" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <!-- Base & ambient gradients -->
+    <rect width="850" height="220" fill="url(#bg-light)" />
+    <rect width="850" height="220" fill="url(#glow-blue-light)" />
+    <rect width="850" height="220" fill="url(#glow-emerald-light)" />
+    <rect x="470" y="0" width="380" height="220" fill="url(#dots-light)" />
+
+    <!-- Status pill -->
+    <rect x="36" y="30" width="256" height="26" rx="13" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+    <circle cx="52" cy="43" r="4" fill="#1A7F37" />
+    <text x="64" y="47" fill="#24292F" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="0.4">FULL STACK DEV · ONES &amp; ZEROS</text>
+
+    <!-- Name & handle -->
+    <text x="36" y="102" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8">Chamod Isuru<tspan dx="12" fill="#0969DA" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="500" letter-spacing="0">@isuruisuru</tspan></text>
+
+    <!-- Tagline -->
+    <text x="36" y="132" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">Building full-stack web apps, scalable APIs &amp; AI-assisted systems.</text>
+
+    <!-- Tech pills -->
+    <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500">
+      <rect x="36" y="158" width="90" height="28" rx="7" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+      <text x="81" y="176" text-anchor="middle" fill="#1F2328">TypeScript</text>
+
+      <rect x="134" y="158" width="74" height="28" rx="7" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+      <text x="171" y="176" text-anchor="middle" fill="#1F2328">Next.js</text>
+
+      <rect x="216" y="158" width="98" height="28" rx="7" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+      <text x="265" y="176" text-anchor="middle" fill="#1F2328">Spring Boot</text>
+
+      <rect x="322" y="158" width="74" height="28" rx="7" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+      <text x="359" y="176" text-anchor="middle" fill="#1F2328">FastAPI</text>
+
+      <rect x="404" y="158" width="66" height="28" rx="7" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+      <text x="437" y="176" text-anchor="middle" fill="#1F2328">Docker</text>
+    </g>
+
+    <!-- Right-side minimal profile code card -->
+    <rect x="526" y="28" width="288" height="164" rx="10" fill="#FFFFFF" fill-opacity="0.96" stroke="#D0D7DE" stroke-width="1" />
+    <!-- Window dots -->
+    <circle cx="544" cy="45" r="4" fill="#FF5F56" fill-opacity="0.85" />
+    <circle cx="558" cy="45" r="4" fill="#FFBD2E" fill-opacity="0.85" />
+    <circle cx="572" cy="45" r="4" fill="#27C93F" fill-opacity="0.85" />
+    <text x="798" y="48" text-anchor="end" fill="#656D76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5">profile.ts</text>
+    <line x1="526" y1="60" x2="814" y2="60" stroke="#EAEEF2" stroke-width="1" />
+
+    <!-- Code lines -->
+    <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">
+      <text x="544" y="82"><tspan fill="#CF222E">const</tspan><tspan fill="#0550AE"> dev</tspan><tspan fill="#24292F"> = {</tspan></text>
+      <text x="558" y="102"><tspan fill="#656D76">location: </tspan><tspan fill="#0A3069">"Sri Lanka"</tspan><tspan fill="#24292F">,</tspan></text>
+      <text x="558" y="122"><tspan fill="#656D76">focus: </tspan><tspan fill="#0A3069">"Web, APIs &amp; AI"</tspan><tspan fill="#24292F">,</tspan></text>
+      <text x="558" y="142"><tspan fill="#656D76">stack: </tspan><tspan fill="#0A3069">"TS · Java · Py"</tspan><tspan fill="#24292F">,</tspan></text>
+      <text x="558" y="162"><tspan fill="#656D76">music: </tspan><tspan fill="#1A7F37">"always_on"</tspan></text>
+      <text x="544" y="180" fill="#24292F">};</text>
+    </g>
+  </g>
+
+  <!-- Outer border -->
+  <rect x="0.5" y="0.5" width="849" height="219" rx="14" stroke="#D0D7DE" stroke-width="1" />
+</svg>
